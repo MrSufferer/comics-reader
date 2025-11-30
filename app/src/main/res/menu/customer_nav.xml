@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/hometrangchu"
+        android:title="Trang chủ"
+        android:icon="@drawable/account"/>
+    <item
+        android:id="@+id/thongbao"
+        android:title="Thông báo"
+        android:icon="@drawable/account" />
+    <item
+        android:id="@+id/truyen"
+        android:title="Truyện"
+        android:icon="@drawable/account" />
+    <item
+        android:id="@+id/thongtin"
+        android:title="Thông tin "
+        android:icon="@drawable/account" />
+</menu>

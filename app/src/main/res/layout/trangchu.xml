@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <FrameLayout
+        android:id="@+id/frame_layout"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" >
+
+<!--        <LinearLayout-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="match_parent"-->
+<!--            android:orientation="vertical">-->
+
+<!--            <androidx.appcompat.widget.Toolbar-->
+<!--                android:id="@+id/toolbar"-->
+<!--                app:title=" "-->
+<!--                android:background="@color/white"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="?attr/actionBarSize"-->
+<!--                android:layout_marginTop="35dp">-->
+<!--                <TextView-->
+<!--                    android:id="@+id/tv_TimKiemHome"-->
+<!--                    android:layout_width="200dp"-->
+<!--                    android:layout_height="35dp"-->
+<!--                    android:text="Tim kiem truyen"-->
+<!--                    android:gravity="center_vertical"-->
+<!--                    android:background="@drawable/khung"-->
+<!--                    android:paddingLeft="35dp"-->
+<!--                    android:drawableLeft="@drawable/ic_baseline_search_24" />-->
+<!--                <TextView-->
+<!--                    android:id="@+id/tv_thongbao"-->
+<!--                    android:layout_width="40dp"-->
+<!--                    android:layout_height="35dp"-->
+<!--                    android:text="thông báo"-->
+<!--                    android:textSize="8dp"-->
+<!--                    android:drawableTop="@drawable/ic_noti"-->
+<!--                    android:gravity="center"/>-->
+<!--                <TextView-->
+<!--                    android:layout_width="40dp"-->
+<!--                    android:layout_height="35dp"-->
+<!--                    android:text="Điểm danh"-->
+<!--                    android:textSize="8dp"-->
+<!--                    android:gravity="center"-->
+<!--                    app:drawableTopCompat="@drawable/ic_reward" />-->
+<!--            </androidx.appcompat.widget.Toolbar>-->
+
+<!--            <androidx.drawerlayout.widget.DrawerLayout-->
+<!--                android:id="@+id/drlo"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="match_parent"-->
+<!--                android:fitsSystemWindows="true">-->
+
+<!--                <com.google.android.material.navigation.NavigationView-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="match_parent"-->
+<!--                    android:id="@+id/nvv"-->
+<!--                    app:menu="@menu/menu"-->
+<!--                    android:layout_gravity="start"/>-->
+<!--                &lt;!&ndash;        app:headerLayout="@layout/header"&ndash;&gt;-->
+
+<!--                <ScrollView-->
+<!--                    android:layout_width="match_parent"-->
+<!--                    android:layout_height="match_parent"-->
+<!--                    android:layout_marginTop="50dp">-->
+
+<!--                    <LinearLayout-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="match_parent"-->
+<!--                        android:orientation="vertical">-->
+
+<!--                        &lt;!&ndash;            <androidx.appcompat.widget.Toolbar&ndash;&gt;-->
+<!--                        &lt;!&ndash;                android:id="@+id/toolbar"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                app:title=" "&ndash;&gt;-->
+<!--                        &lt;!&ndash;                android:background="@color/white"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                android:layout_width="match_parent"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                android:layout_height="?attr/actionBarSize">&ndash;&gt;-->
+<!--                        &lt;!&ndash;                <TextView&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    android:id="@+id/tv_TimKiemHome"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    android:layout_width="200dp"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    android:layout_height="35dp"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    android:text="Tim kiem truyen"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    android:gravity="center_vertical"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    android:background="@drawable/khung"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    android:paddingLeft="35dp"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    android:drawableLeft="@drawable/ic_baseline_search_24" />&ndash;&gt;-->
+<!--                        &lt;!&ndash;                <TextView&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    android:layout_width="40dp"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    android:layout_height="35dp"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    android:text="thông báo"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    android:textSize="8dp"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    android:drawableTop="@drawable/ic_noti"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    android:gravity="center"/>&ndash;&gt;-->
+<!--                        &lt;!&ndash;                <TextView&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    android:layout_width="40dp"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    android:layout_height="35dp"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    android:text="Điểm danh"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    android:textSize="8dp"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    android:gravity="center"&ndash;&gt;-->
+<!--                        &lt;!&ndash;                    app:drawableTopCompat="@drawable/ic_reward" />&ndash;&gt;-->
+<!--                        &lt;!&ndash;            </androidx.appcompat.widget.Toolbar>&ndash;&gt;-->
+
+
+<!--                        <ViewFlipper-->
+<!--                            android:id="@+id/vf"-->
+<!--                            android:layout_width="match_parent"-->
+<!--                            android:layout_height="200dp"-->
+<!--                            android:layout_marginBottom="10dp">-->
+<!--                        </ViewFlipper>-->
+
+<!--                        <LinearLayout-->
+<!--                            android:layout_width="match_parent"-->
+<!--                            android:layout_height="100dp"-->
+<!--                            android:layout_gravity="center"-->
+<!--                            android:gravity="center">-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/tv_xephang"-->
+<!--                                android:layout_width="85dp"-->
+<!--                                android:layout_height="75dp"-->
+<!--                                android:text="Xếp hạng"-->
+<!--                                android:textSize="12dp"-->
+<!--                                android:gravity="center"-->
+<!--                                android:drawableTop="@drawable/ic_baseline_leaderboard40"/>-->
+<!--                            <TextView-->
+<!--                                android:id="@+id/tv_theloai"-->
+<!--                                android:layout_width="85dp"-->
+<!--                                android:layout_height="75dp"-->
+<!--                                android:text="Thể loại"-->
+<!--                                android:textSize="12dp"-->
+<!--                                android:gravity="center"-->
+<!--                                android:drawableTop="@drawable/ic_category"/>-->
+<!--                            <TextView-->
+<!--                                android:layout_width="85dp"-->
+<!--                                android:layout_height="75dp"-->
+<!--                                android:text="Điểm thưởng"-->
+<!--                                android:textSize="12dp"-->
+<!--                                android:gravity="center"-->
+<!--                                android:drawableTop="@drawable/ic_points"/>-->
+
+
+<!--                        </LinearLayout>-->
+
+<!--                        <LinearLayout-->
+<!--                            android:background="@color/white"-->
+<!--                            android:layout_width="match_parent"-->
+<!--                            android:layout_height="match_parent"-->
+<!--                            android:orientation="vertical">-->
+<!--                            &lt;!&ndash;                <TextView&ndash;&gt;-->
+<!--                            &lt;!&ndash;                    android:layout_width="match_parent"&ndash;&gt;-->
+<!--                            &lt;!&ndash;                    android:layout_height="wrap_content"&ndash;&gt;-->
+<!--                            &lt;!&ndash;                    android:textColor="@color/white"&ndash;&gt;-->
+<!--                            &lt;!&ndash;                    android:layout_margin="5dp"&ndash;&gt;-->
+<!--                            &lt;!&ndash;                    android:text="Truyen moi"&ndash;&gt;-->
+<!--                            &lt;!&ndash;                    android:textStyle="bold"&ndash;&gt;-->
+<!--                            &lt;!&ndash;                    android:textSize="20dp"&ndash;&gt;-->
+<!--                            &lt;!&ndash;                    android:background="@color/green"/>&ndash;&gt;-->
+<!--                            <androidx.recyclerview.widget.RecyclerView-->
+<!--                                android:id="@+id/rv"-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:layout_marginStart="10dp"-->
+<!--                                android:layout_marginBottom="10dp"/>-->
+<!--                        </LinearLayout>-->
+
+<!--                        <LinearLayout-->
+<!--                            android:background="@color/white"-->
+<!--                            android:layout_width="match_parent"-->
+<!--                            android:layout_height="match_parent"-->
+<!--                            android:orientation="vertical">-->
+
+<!--                            <androidx.recyclerview.widget.RecyclerView-->
+<!--                                android:id="@+id/rv2"-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:layout_marginStart="10dp"-->
+<!--                                android:layout_marginBottom="10dp"/>-->
+<!--                        </LinearLayout>-->
+
+<!--                        <LinearLayout-->
+<!--                            android:background="@color/white"-->
+<!--                            android:layout_width="match_parent"-->
+<!--                            android:layout_height="match_parent"-->
+<!--                            android:orientation="vertical">-->
+
+<!--                            <androidx.recyclerview.widget.RecyclerView-->
+<!--                                android:id="@+id/rv3"-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:layout_marginStart="10dp"-->
+<!--                                android:layout_marginBottom="10dp"/>-->
+<!--                        </LinearLayout>-->
+<!--                    </LinearLayout>-->
+
+<!--                </ScrollView>-->
+
+<!--            </androidx.drawerlayout.widget.DrawerLayout>-->
+<!--        </LinearLayout>-->
+
+
+    </FrameLayout>
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigationView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="@color/white"
+        app:itemIconTint="@color/black"
+        app:itemTextColor="@color/black"
+        app:menu="@menu/customer_nav" />
+</LinearLayout>
